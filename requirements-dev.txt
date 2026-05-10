@@ -1,0 +1,2 @@
+# After backend deps: pip install -r backend/requirements.txt
+pytest>=7.4.0

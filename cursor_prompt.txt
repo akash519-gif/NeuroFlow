@@ -1,0 +1,42 @@
+Project: NeuroFlow EEG meditation platform
+Goal: Complete the MVP using the current codebase and documentation.
+
+Use these files as the source of truth:
+- PROJECT_COMPLETION_REPORT.md
+- README.md
+- Oum Headband prd.pdf
+- backend/api/main.py
+- backend/signal_processing/eeg_processor.py
+- backend/signal_processing/emotion_classifier.py
+- backend/audio_engine/audio_engine.py
+- backend/database/models.py
+- neuroflow_app/lib/main.dart
+- neuroflow_app/lib/screens
+- neuroflow_app/pubspec.yaml
+
+Key PRD requirements from the PDF:
+- Live EEG sensing with 256 Hz input and real-time adaptation.
+- Live UI showing waveform, state, and band percentages (gamma, beta, alpha, theta, delta).
+- State calculation: M.Ex = (alpha% + theta%) / (beta% + gamma%).
+  - Stressed if M.Ex < 1 and gamma > beta.
+  - Active if M.Ex < 1 and gamma < beta.
+  - Relaxed Calm if M.Ex >= 1 and theta < alpha.
+  - Deep Meditation if M.Ex >= 1 and alpha < theta.
+- Adaptive audio changes: volume 100/80/60 and binaural 8Hz/6Hz by state.
+- Meditation flow: splash -> connect/device demo -> live brain activity -> start meditation -> session report.
+- Session report must include prominent brain state, state percentages by duration, brain activity graph, stress reduction %, calm/deep state time, return-to-calm speed, and wandering count.
+
+Primary tasks:
+1. Confirm and complete backend functionality for session start/end, EEG analysis, emotion classification, recommended audio settings, and SQLite storage.
+2. Implement or fix the PRD state logic and ensure the backend returns state, confidence, audio settings, and metrics matching the PDF.
+3. Add or adjust API models/responses for live band percentages, brain state, dominant frequency, and report metrics.
+4. Validate audio engine behavior and ensure recommended settings match PRD state transitions.
+5. Complete the frontend path using the Flutter app to support demo/simulator, live brain activity, meditation start, and session report screens.
+6. Keep changes minimal and maintain the existing architecture. Do not rewrite unrelated directories such as android-sdk or tools.
+
+Constraints for Cursor:
+- Use the current project files only.
+- Avoid verbose design discussion; provide concise implementation changes.
+- Minimize tokens by focusing on concrete fixes and code.
+- Prefer direct code edits over long explanations.
+- If any requirement is unclear, ask one follow-up question instead of guessing.

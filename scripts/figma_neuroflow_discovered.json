@@ -1,0 +1,4714 @@
+{
+  "file_key": "cFfhcZuI9JoDtY9hDyuLNE",
+  "scope_node_ids": [
+    "39:2801",
+    "41:4911",
+    "41:4910",
+    "43:5331",
+    "43:5370",
+    "43:5634"
+  ],
+  "candidates": [
+    {
+      "id": "43:5370",
+      "name": " Mode Selection",
+      "type": "FRAME",
+      "path": " Mode Selection",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5393",
+      "name": "Button Primary Icon",
+      "type": "FRAME",
+      "path": " Mode Selection / Button Primary Icon",
+      "area": 17920.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5394",
+      "name": "Content",
+      "type": "FRAME",
+      "path": " Mode Selection / Button Primary Icon / Content",
+      "area": 2772.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5372",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": " Mode Selection / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5385",
+      "name": "Frame 5",
+      "type": "FRAME",
+      "path": " Mode Selection / Frame 5",
+      "area": 78654.57275390625,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5386",
+      "name": "Logo",
+      "type": "GROUP",
+      "path": " Mode Selection / Frame 5 / Logo",
+      "area": 16959.14658192033,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5387",
+      "name": "Group 1",
+      "type": "GROUP",
+      "path": " Mode Selection / Frame 5 / Logo / Group 1",
+      "area": 16959.14658192033,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2801",
+      "name": "Meditation",
+      "type": "FRAME",
+      "path": "Meditation",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2828",
+      "name": "Frame 1000003807",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807",
+      "area": 237862.31396484375,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2829",
+      "name": "Card-Collections",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections",
+      "area": 72384.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2844",
+      "name": "Card-Collections",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections",
+      "area": 79990.31396484375,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2858",
+      "name": "Card-Collections",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections",
+      "area": 78624.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2830",
+      "name": "Frame 1000003802",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003802",
+      "area": 38640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2859",
+      "name": "Frame 1000003803",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803",
+      "area": 44240.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2833",
+      "name": "Frame 1000003805",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805",
+      "area": 14560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2846",
+      "name": "Frame 1000003805",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805",
+      "area": 14560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2834",
+      "name": "Frame 1000003804",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804",
+      "area": 12428.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2847",
+      "name": "Frame 1000003804",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804",
+      "area": 13052.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2835",
+      "name": "Frame 1000003800",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800",
+      "area": 9984.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2848",
+      "name": "Frame 1000003800",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800",
+      "area": 9984.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2836",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800 / Title",
+      "area": 4224.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2849",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800 / Title",
+      "area": 4224.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2850",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800 / Title / Title",
+      "area": 2662.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2863",
+      "name": "Frame 1000003806",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806",
+      "area": 14560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2864",
+      "name": "Frame 1000003804",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806 / Frame 1000003804",
+      "area": 13052.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2865",
+      "name": "Frame 1000003800",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806 / Frame 1000003804 / Frame 1000003800",
+      "area": 9984.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2866",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806 / Frame 1000003804 / Frame 1000003800 / Title",
+      "area": 4224.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2874",
+      "name": "Frame 1000003811",
+      "type": "FRAME",
+      "path": "Meditation / Frame 1000003811",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2802",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2875",
+      "name": "Meditation",
+      "type": "FRAME",
+      "path": "Meditation / Meditation",
+      "area": 130680.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2876",
+      "name": "Button Primary Icon",
+      "type": "INSTANCE",
+      "path": "Meditation / Meditation / Button Primary Icon",
+      "area": 20104.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2876;604:28844",
+      "name": "Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Button Primary Icon / Content",
+      "area": 4104.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2877",
+      "name": "Frame 1000003810",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810",
+      "area": 99778.271484375,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2879",
+      "name": "Frame 1000003809",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809",
+      "area": 82138.26599121094,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2880",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow",
+      "area": 16560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "110:737",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow",
+      "area": 16560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2887",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow",
+      "area": 16560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2894",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow",
+      "area": 16560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2881",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "110:738",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2888",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2895",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2882",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "110:739",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2889",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2896",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 14352.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2883",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "110:740",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2890",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2897",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2884",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 2816.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "110:741",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 2816.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2891",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 2816.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2898",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "Meditation / Meditation / Frame 1000003810 / Frame 1000003809 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 2816.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2815",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "Meditation / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2816",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4737",
+      "name": "Meditation Setup",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4751",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4774",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / Frame 1000003825",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4775",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / Frame 1000003825 / Frame 1000003824",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4771",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4738",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "82:679",
+      "name": "gRAPH",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / gRAPH",
+      "area": 42025.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4764",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4766",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation Set up / Meditation Setup / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4649",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4697",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4777",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4817",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4864",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4663",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4711",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4791",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4831",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4878",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4686",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4734",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4814",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4851",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4898",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4687",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4735",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4815",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4852",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4899",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4689",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4854",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4683",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4731",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4811",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4862",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4901",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4650",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4698",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4778",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4818",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4865",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "139:1379",
+      "name": "gRAPH",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / gRAPH",
+      "area": 42025.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "139:1382",
+      "name": "gRAPH",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / gRAPH",
+      "area": 42025.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "139:1376",
+      "name": "gRAPH",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / gRAPH",
+      "area": 42025.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "139:1370",
+      "name": "gRAPH",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / gRAPH",
+      "area": 42025.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "139:1373",
+      "name": "gRAPH",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / gRAPH",
+      "area": 42025.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4676",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4724",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4804",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4844",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4891",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4678",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4726",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4806",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4846",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4893",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Meditation Set up / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5331",
+      "name": "Splash Screen",
+      "type": "FRAME",
+      "path": "Splash Screen",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5332",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Splash Screen / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5345",
+      "name": "Frame 5",
+      "type": "FRAME",
+      "path": "Splash Screen / Frame 5",
+      "area": 78654.57275390625,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5346",
+      "name": "Logo",
+      "type": "GROUP",
+      "path": "Splash Screen / Frame 5 / Logo",
+      "area": 16959.14658192033,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5347",
+      "name": "Group 1",
+      "type": "GROUP",
+      "path": "Splash Screen / Frame 5 / Logo / Group 1",
+      "area": 16959.14658192033,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4911",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4925",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4949",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Stressed / Frame 1000003825",
+      "area": 28196.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4950",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4952",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "119:881",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "Stressed / Frame 1000003825 / Frame 1000003825",
+      "area": 3240.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4912",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4938",
+      "name": "header",
+      "type": "FRAME",
+      "path": "Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4940",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5371",
+      "name": "magnific_revolove-the-circle-slowl_2904872945 1",
+      "path": "UX flow and Screens / Device Connection or Demo /  Mode Selection / magnific_revolove-the-circle-slowl_2904872945 1",
+      "area": 2007372.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "74:172",
+      "name": "0 State",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State",
+      "area": 320400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:198",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Frame 12",
+      "area": 12996.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:173",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "82:729",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Frame 9",
+      "area": 44253.00090730749,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "82:730",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / 0 State / Frame 9 / Group 4",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "82:733",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / 0 State / Frame 9 / Group 5",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:221",
+      "name": "Group 45",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:222",
+      "name": "Radio Item list",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:223",
+      "name": "Frame 48097426",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097426",
+      "area": 28640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:226",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097426 / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:224",
+      "name": "Frame 48097427",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097426 / Frame 48097427",
+      "area": 20764.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:229",
+      "name": "Frame 48097428",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428",
+      "area": 149344.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:230",
+      "name": "Frame 48097429",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429",
+      "area": 9386.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:231",
+      "name": "S2",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:236",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I74:236;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:237",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:252",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:267",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:282",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:297",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:238",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:253",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:268",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:283",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:298",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:239",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:254",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:269",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:284",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:299",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:240",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:255",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:270",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:285",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:300",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:244",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:259",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:274",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:289",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:304",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:312",
+      "name": "Navigation Tab",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Navigation Tab",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:313",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Navigation Tab / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:317",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Navigation Tab / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:186",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "74:187",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / 0 State / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2060",
+      "name": "Active State",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State",
+      "area": 320400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:85",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 1000003833",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:86",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 1000003833 / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:90",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 1000003833 / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2086",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 12",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2087",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 12 / Frame 8",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2088",
+      "name": "Frame 10",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 12 / Frame 8 / Frame 10",
+      "area": 95040.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2102",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 12 / Frame 8 / Frame 9",
+      "area": 44253.00090730749,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2103",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 12 / Frame 8 / Frame 9 / Group 4",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2106",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 12 / Frame 8 / Frame 9 / Group 5",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2061",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2109",
+      "name": "Group 45",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2110",
+      "name": "Radio Item list",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2111",
+      "name": "Frame 48097426",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097426",
+      "area": 28640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2114",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097426 / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2112",
+      "name": "Frame 48097427",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097426 / Frame 48097427",
+      "area": 20764.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2117",
+      "name": "Frame 48097428",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428",
+      "area": 149344.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2118",
+      "name": "Frame 48097429",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429",
+      "area": 9386.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2119",
+      "name": "S2",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2121",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar",
+      "area": 2860.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2121;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2123",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 6148.1875,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2122;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2123;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2124;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2125",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2140",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2155",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2170",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2185",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2126",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2141",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2156",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2171",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2186",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2127",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2142",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2157",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2172",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2187",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2128",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2143",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2158",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2173",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2188",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2132",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2147",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2162",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2177",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2192",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2074",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2075",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Active State / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2480",
+      "name": "Deep Meditative",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative",
+      "area": 320400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:105",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 1000003833",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:106",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 1000003833 / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:110",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 1000003833 / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2506",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 12",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2507",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 12 / Frame 8",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2508",
+      "name": "Frame 10",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 12 / Frame 8 / Frame 10",
+      "area": 95040.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2522",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 12 / Frame 8 / Frame 9",
+      "area": 44253.00090730749,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2523",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 12 / Frame 8 / Frame 9 / Group 4",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2526",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 12 / Frame 8 / Frame 9 / Group 5",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2481",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2529",
+      "name": "Group 45",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2530",
+      "name": "Radio Item list",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2531",
+      "name": "Frame 48097426",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097426",
+      "area": 28640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2534",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097426 / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2532",
+      "name": "Frame 48097427",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097426 / Frame 48097427",
+      "area": 20764.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2537",
+      "name": "Frame 48097428",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428",
+      "area": 149344.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2538",
+      "name": "Frame 48097429",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429",
+      "area": 9386.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2539",
+      "name": "S2",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2540",
+      "name": "Background",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background",
+      "area": 4186.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2541",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar",
+      "area": 4108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2541;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2542;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2543;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2544;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2545",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2560",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2575",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2590",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2605",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2546",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2561",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2576",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2591",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2606",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2547",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2562",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2577",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2592",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2607",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2548",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2563",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2578",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2593",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2608",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2552",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2567",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2582",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2597",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2612",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2494",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2495",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Deep Meditative / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2620",
+      "name": "Focussed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed",
+      "area": 320400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:95",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 1000003833",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:96",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 1000003833 / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:100",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 1000003833 / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2646",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 12",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2647",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 12 / Frame 8",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2648",
+      "name": "Frame 10",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 12 / Frame 8 / Frame 10",
+      "area": 95040.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2662",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 12 / Frame 8 / Frame 9",
+      "area": 44253.00090730749,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2663",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 12 / Frame 8 / Frame 9 / Group 4",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2666",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 12 / Frame 8 / Frame 9 / Group 5",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2621",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2669",
+      "name": "Group 45",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2670",
+      "name": "Radio Item list",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2671",
+      "name": "Frame 48097426",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097426",
+      "area": 28640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2674",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097426 / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2672",
+      "name": "Frame 48097427",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097426 / Frame 48097427",
+      "area": 20764.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2677",
+      "name": "Frame 48097428",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428",
+      "area": 149344.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2678",
+      "name": "Frame 48097429",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429",
+      "area": 9386.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2679",
+      "name": "S2",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2681",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar",
+      "area": 2860.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2681;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2683",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 6148.1875,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2684",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 3510.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2682;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2683;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2684;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2685",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2700",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2715",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2730",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2745",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2686",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2701",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2716",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2731",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2746",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2687",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2702",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2717",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2732",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2747",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2688",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2703",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2718",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2733",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2748",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2692",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2707",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2722",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2737",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2752",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2634",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2635",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Focussed / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2340",
+      "name": "Relaxed Calm",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm",
+      "area": 320400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:115",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 1000003833",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:116",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 1000003833 / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:120",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 1000003833 / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2366",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 12",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2367",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 12 / Frame 8",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2368",
+      "name": "Frame 10",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 12 / Frame 8 / Frame 10",
+      "area": 95040.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2382",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 12 / Frame 8 / Frame 9",
+      "area": 44253.00090730749,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2383",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 12 / Frame 8 / Frame 9 / Group 4",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2386",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 12 / Frame 8 / Frame 9 / Group 5",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2341",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2389",
+      "name": "Group 45",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2390",
+      "name": "Radio Item list",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2391",
+      "name": "Frame 48097426",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097426",
+      "area": 28640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2394",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097426 / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2392",
+      "name": "Frame 48097427",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097426 / Frame 48097427",
+      "area": 20764.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2397",
+      "name": "Frame 48097428",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428",
+      "area": 149344.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2398",
+      "name": "Frame 48097429",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429",
+      "area": 9386.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2399",
+      "name": "S2",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2401",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar",
+      "area": 2860.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2401;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2402",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 5590.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2402;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2403;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2404;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2405",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2420",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2435",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2450",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2465",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2406",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2421",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2436",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2451",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2466",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2407",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2422",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2437",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2452",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2467",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2408",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2423",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2438",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2453",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2468",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2412",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2427",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2442",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2457",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2472",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2354",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2355",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Relaxed Calm / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2200",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed",
+      "area": 320400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2226",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 12",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2227",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 12 / Frame 8",
+      "area": 73644.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2228",
+      "name": "Frame 10",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 12 / Frame 8 / Frame 10",
+      "area": 95040.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2242",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 12 / Frame 8 / Frame 9",
+      "area": 44253.00090730749,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2243",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 12 / Frame 8 / Frame 9 / Group 4",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2246",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 12 / Frame 8 / Frame 9 / Group 5",
+      "area": 22126.500453653745,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2201",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2249",
+      "name": "Group 45",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2250",
+      "name": "Radio Item list",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list",
+      "area": 185962.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2251",
+      "name": "Frame 48097426",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097426",
+      "area": 28640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2254",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097426 / Frame 3604",
+      "area": 4620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2252",
+      "name": "Frame 48097427",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097426 / Frame 48097427",
+      "area": 20764.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2257",
+      "name": "Frame 48097428",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428",
+      "area": 149344.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2258",
+      "name": "Frame 48097429",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429",
+      "area": 9386.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2259",
+      "name": "S2",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2",
+      "area": 8554.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2261",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar",
+      "area": 2860.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2261;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Background / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2263",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 6148.1875,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2264",
+      "name": "Graph Bar",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar",
+      "area": 4966.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2262;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2263;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "I39:2264;45:1861",
+      "name": "Lines",
+      "type": "INSTANCE",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / Frame 48097429 / S2 / Graph Bar / Lines",
+      "area": 9620.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2265",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2280",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2295",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2310",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2325",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow",
+      "area": 23335.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2266",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2281",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2296",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2311",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2326",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2267",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2282",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2297",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2312",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2327",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22295.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2268",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2283",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2298",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2313",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2328",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2272",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2287",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2302",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2317",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2332",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Group 45 / Radio Item list / Frame 48097428 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:78",
+      "name": "Navigation Tab",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Navigation Tab",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:77",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Navigation Tab / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:80",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Navigation Tab / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2214",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2215",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Live EEG / Stressed / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4969",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5086",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5145",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5263",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4983",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5100",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5159",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5277",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5007",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825",
+      "area": 28196.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5125",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825",
+      "area": 28196.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5184",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825",
+      "area": 28196.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5302",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825",
+      "area": 28196.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5136",
+      "name": "Frame 1000003823",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003823",
+      "area": 3264.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "119:869",
+      "name": "Frame 1000003823",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003823",
+      "area": 3240.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5008",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5126",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5185",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5303",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5010",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5128",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5187",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5305",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 13908.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "119:893",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003825",
+      "area": 3240.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "119:845",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003825 / Frame 1000003825",
+      "area": 3168.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5123",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5182",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5300",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5183",
+      "name": "magnific_add-animation-to-the-lotu_2903520507 1",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903520507 1",
+      "area": 95015.19512939453,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:5301",
+      "name": "magnific_add-animation-to-the-lotu_2903520507 1",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903520507 1",
+      "area": 95015.19512939453,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4970",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5087",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5146",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5264",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4996",
+      "name": "header",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5113",
+      "name": "header",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5172",
+      "name": "header",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5290",
+      "name": "header",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4998",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5115",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5174",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5292",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:4948",
+      "name": "magnific_add-animation-to-the-lotu_2903290764 (1) 1",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / magnific_add-animation-to-the-lotu_2903290764 (1) 1",
+      "area": 97378.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:5006",
+      "name": "magnific_add-animation-to-the-lotu_2903290764 (1) 1",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / magnific_add-animation-to-the-lotu_2903290764 (1) 1",
+      "area": 97378.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:5124",
+      "name": "magnific_add-animation-to-the-lotu_2903474607 (1) 1",
+      "path": "UX flow and Screens / Meditation Screens with States / Stressed / magnific_add-animation-to-the-lotu_2903474607 (1) 1",
+      "area": 95853.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4772",
+      "name": "magnific_add-animation-to-the-lotu_2903589505 1",
+      "path": "UX flow and Screens / Meditation Set up / Meditation Setup / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903589505 1",
+      "area": 96480.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "139:1368",
+      "name": "37d7e533f4897446bf0ccb0864b59b55 1",
+      "path": "UX flow and Screens / Meditation Set up / Meditation Setup / gRAPH / 37d7e533f4897446bf0ccb0864b59b55 1",
+      "area": 21182.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4684",
+      "name": "magnific_add-animation-to-the-lotu_2903589505 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903589505 1",
+      "area": 96480.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4732",
+      "name": "magnific_add-animation-to-the-lotu_2903589505 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903589505 1",
+      "area": 96480.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4812",
+      "name": "magnific_add-animation-to-the-lotu_2903589505 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903589505 1",
+      "area": 96480.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4863",
+      "name": "magnific_add-animation-to-the-lotu_2903589505 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903589505 1",
+      "area": 96480.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:4902",
+      "name": "magnific_add-animation-to-the-lotu_2903589505 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903589505 1",
+      "area": 96480.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "139:1380",
+      "name": "37d7e533f4897446bf0ccb0864b59b55 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / gRAPH / 37d7e533f4897446bf0ccb0864b59b55 1",
+      "area": 21182.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "139:1383",
+      "name": "37d7e533f4897446bf0ccb0864b59b55 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / gRAPH / 37d7e533f4897446bf0ccb0864b59b55 1",
+      "area": 21182.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "139:1377",
+      "name": "37d7e533f4897446bf0ccb0864b59b55 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / gRAPH / 37d7e533f4897446bf0ccb0864b59b55 1",
+      "area": 21182.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "139:1371",
+      "name": "37d7e533f4897446bf0ccb0864b59b55 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / gRAPH / 37d7e533f4897446bf0ccb0864b59b55 1",
+      "area": 21182.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "139:1374",
+      "name": "37d7e533f4897446bf0ccb0864b59b55 1",
+      "path": "UX flow and Screens / Meditation Set up / Stressed / gRAPH / 37d7e533f4897446bf0ccb0864b59b55 1",
+      "area": 21182.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "43:5401",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed",
+      "area": 351720.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5416",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5440",
+      "name": "Frame 1000003816",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003816",
+      "area": 17236.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5443",
+      "name": "Frame 1000003827",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003827",
+      "area": 38880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5444",
+      "name": "Frame 1000003818",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003827 / Frame 1000003818",
+      "area": 9396.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5448",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003827 / Frame 1000003819",
+      "area": 5811.111068725586,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5452",
+      "name": "Frame 1000003820",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003827 / Frame 1000003820",
+      "area": 7611.1114501953125,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5457",
+      "name": "Frame 1000003828",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828",
+      "area": 51264.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5458",
+      "name": "Frame 11",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 11",
+      "area": 27837.879054308636,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5471",
+      "name": "Frame 12",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12",
+      "area": 51264.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5496",
+      "name": "Frame 1000003817",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 1000003817",
+      "area": 14722.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5472",
+      "name": "Frame 8",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 8",
+      "area": 39380.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5473",
+      "name": "Frame 10",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 8 / Frame 10",
+      "area": 27837.879054308636,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5486",
+      "name": "Frame 9",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 8 / Frame 9",
+      "area": 18051.331574112177,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5487",
+      "name": "Group 4",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 8 / Frame 9 / Group 4",
+      "area": 6481.006084598601,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5490",
+      "name": "Group 5",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 8 / Frame 9 / Group 5",
+      "area": 6481.006084598601,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5493",
+      "name": "Group 6",
+      "type": "GROUP",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003828 / Frame 12 / Frame 8 / Frame 9 / Group 6",
+      "area": 5089.319404914975,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5508",
+      "name": "Frame 1000003829",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829",
+      "area": 138960.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5509",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow",
+      "area": 23400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "128:1339",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow",
+      "area": 23400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5520",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow",
+      "area": 23400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5531",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow",
+      "area": 28080.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5542",
+      "name": "TableRow",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow",
+      "area": 23400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5510",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "128:1340",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5521",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5532",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content",
+      "area": 26832.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5543",
+      "name": "\u270f\ufe0f Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5511",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "128:1341",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5522",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5533",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 26832.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5544",
+      "name": "Left Content",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content",
+      "area": 22360.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5512",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "128:1342",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5523",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5534",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 11760.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5545",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604",
+      "area": 9030.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5513",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "128:1343",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5524",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5535",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 7168.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5546",
+      "name": "Frame 3604",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 1000003829 / TableRow / \u270f\ufe0f Content / Left Content / Frame 3604 / Frame 3604",
+      "area": 5504.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5403",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5431",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5432",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / Top Nav / Frame 7",
+      "area": 11818.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5429",
+      "name": "header",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Report Generation / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5456",
+      "name": "magnific_make-this-lotus-1ec7da-co_2903588687 1",
+      "path": "UX flow and Screens / Report Generation / Stressed / magnific_make-this-lotus-1ec7da-co_2903588687 1",
+      "area": 27556.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:1975",
+      "name": "Meditation",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation",
+      "area": 372600.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2002",
+      "name": "Frame 1000003807",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807",
+      "area": 237862.31396484375,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2003",
+      "name": "Card-Collections",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections",
+      "area": 72384.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2018",
+      "name": "Card-Collections",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections",
+      "area": 79990.31396484375,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2032",
+      "name": "Card-Collections",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections",
+      "area": 78624.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2857",
+      "name": "16e3dd7dc8aa50c234204663423b2a8a-removebg-preview 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / 16e3dd7dc8aa50c234204663423b2a8a-removebg-preview 1",
+      "area": 3362.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2031",
+      "name": "16e3dd7dc8aa50c234204663423b2a8a-removebg-preview 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / 16e3dd7dc8aa50c234204663423b2a8a-removebg-preview 1",
+      "area": 3362.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2004",
+      "name": "Frame 1000003802",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003802",
+      "area": 38640.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2832",
+      "name": "871e59ce9dce25d59338df0ff174c045-removebg-preview 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003802 / 871e59ce9dce25d59338df0ff174c045-removebg-preview 1",
+      "area": 3025.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2006",
+      "name": "871e59ce9dce25d59338df0ff174c045-removebg-preview 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003802 / 871e59ce9dce25d59338df0ff174c045-removebg-preview 1",
+      "area": 3025.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2831",
+      "name": "image 7",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003802 / image 7",
+      "area": 156800.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2005",
+      "name": "image 7",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003802 / image 7",
+      "area": 156800.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2033",
+      "name": "Frame 1000003803",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803",
+      "area": 44240.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2860",
+      "name": "WhatsApp Image 2026-04-30 at 16.54.53 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803 / WhatsApp Image 2026-04-30 at 16.54.53 1",
+      "area": 95676.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2034",
+      "name": "WhatsApp Image 2026-04-30 at 16.54.53 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803 / WhatsApp Image 2026-04-30 at 16.54.53 1",
+      "area": 95676.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2861",
+      "name": "ac16e637cb56825402a2273c51b36ff7-removebg-preview 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803 / ac16e637cb56825402a2273c51b36ff7-removebg-preview 1",
+      "area": 1710.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2035",
+      "name": "ac16e637cb56825402a2273c51b36ff7-removebg-preview 1",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803 / ac16e637cb56825402a2273c51b36ff7-removebg-preview 1",
+      "area": 1710.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2862",
+      "name": "ac16e637cb56825402a2273c51b36ff7-removebg-preview 2",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803 / ac16e637cb56825402a2273c51b36ff7-removebg-preview 2",
+      "area": 1710.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2036",
+      "name": "ac16e637cb56825402a2273c51b36ff7-removebg-preview 2",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003803 / ac16e637cb56825402a2273c51b36ff7-removebg-preview 2",
+      "area": 1710.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2007",
+      "name": "Frame 1000003805",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805",
+      "area": 14560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2020",
+      "name": "Frame 1000003805",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805",
+      "area": 14560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2008",
+      "name": "Frame 1000003804",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804",
+      "area": 12428.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2021",
+      "name": "Frame 1000003804",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804",
+      "area": 13052.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2009",
+      "name": "Frame 1000003800",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800",
+      "area": 9984.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2022",
+      "name": "Frame 1000003800",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800",
+      "area": 9984.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2010",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800 / Title",
+      "area": 4224.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2023",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800 / Title",
+      "area": 4224.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2024",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003805 / Frame 1000003804 / Frame 1000003800 / Title / Title",
+      "area": 2662.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2037",
+      "name": "Frame 1000003806",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806",
+      "area": 14560.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2038",
+      "name": "Frame 1000003804",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806 / Frame 1000003804",
+      "area": 13052.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2039",
+      "name": "Frame 1000003800",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806 / Frame 1000003804 / Frame 1000003800",
+      "area": 9984.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2040",
+      "name": "Title",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / Frame 1000003806 / Frame 1000003804 / Frame 1000003800 / Title",
+      "area": 4224.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:2845",
+      "name": "image 5",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / image 5",
+      "area": 45466.17492675781,
+      "kind": "image_fill"
+    },
+    {
+      "id": "39:2019",
+      "name": "image 5",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003807 / Card-Collections / image 5",
+      "area": 45466.17492675781,
+      "kind": "image_fill"
+    },
+    {
+      "id": "48:153",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003833",
+      "area": 24412.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:170",
+      "name": "Frame 1000003834",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003833 / Frame 1000003834",
+      "area": 23760.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:154",
+      "name": "Frame 1000003832",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003833 / Frame 1000003834 / Frame 1000003832",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "48:158",
+      "name": "Frame 1000003833",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 1000003833 / Frame 1000003834 / Frame 1000003833",
+      "area": 11880.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:1976",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:1989",
+      "name": "Top Nav",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Top Nav",
+      "area": 13642.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "39:1990",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Selecting meditation / Meditation / Top Nav / Frame 7",
+      "area": 8132.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "43:5368",
+      "name": "magnific_revolove-the-circle-slowl_2904872945 1",
+      "path": "UX flow and Screens / Splash Screen / Splash Screen / magnific_revolove-the-circle-slowl_2904872945 1",
+      "area": 2007372.0,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:5204",
+      "name": "Stressed",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed",
+      "area": 288000.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5218",
+      "name": "Frame 1000003814",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 1000003814",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5243",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 1000003825",
+      "area": 28196.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5244",
+      "name": "Frame 1000003824",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 1000003825 / Frame 1000003824",
+      "area": 20216.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5246",
+      "name": "Frame 1000003819",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 1000003825 / Frame 1000003824 / Frame 1000003819",
+      "area": 10108.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "119:857",
+      "name": "Frame 1000003825",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 1000003825 / Frame 1000003825",
+      "area": 3168.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5241",
+      "name": "Frame 1000003826",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 1000003826",
+      "area": 97378.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5242",
+      "name": "magnific_add-animation-to-the-lotu_2903520507 1",
+      "path": "UX flow and Screens / Stressed / Frame 1000003826 / magnific_add-animation-to-the-lotu_2903520507 1",
+      "area": 95015.19512939453,
+      "kind": "image_fill"
+    },
+    {
+      "id": "41:5205",
+      "name": "Frame 4",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / Frame 4",
+      "area": 15840.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5231",
+      "name": "header",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / header",
+      "area": 14400.0,
+      "kind": "vector_frame"
+    },
+    {
+      "id": "41:5233",
+      "name": "Frame 7",
+      "type": "FRAME",
+      "path": "UX flow and Screens / Stressed / header / Frame 7",
+      "area": 7486.0,
+      "kind": "vector_frame"
+    }
+  ]
+}

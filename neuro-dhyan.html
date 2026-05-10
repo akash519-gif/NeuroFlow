@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroDhyan — Brain State Meditation Analyzer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+/* ===================== DESIGN TOKENS ===================== */
+:root {
+  --color-bg:            #0b0907;
+  --color-surface:       #131009;
+  --color-surface-2:     #1a1612;
+  --color-surface-3:     #221d16;
+  --color-border:        rgba(201,149,42,0.14);
+  --color-divider:       rgba(201,149,42,0.08);
+  --color-text:          #e8dcc8;
+  --color-text-muted:    #9a8f7e;
+  --color-text-faint:    #5c554a;
+  --color-primary:       #c9952a;
+  --color-primary-hover: #e0aa35;
+  --color-primary-hl:    rgba(201,149,42,0.12);
+  --color-alpha:         #2a9d8f;
+  --color-alpha-glow:    rgba(42,157,143,0.35);
+  --color-beta:          #e76f51;
+  --color-beta-glow:     rgba(231,111,81,0.35);
+  --color-theta:         #4a90d9;
+  --color-theta-glow:    rgba(74,144,217,0.35);
+  --color-unknown:       #5c554a;
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+  --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
+  --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
+  --space-1:0.25rem; --space-2:0.5rem; --space-3:0.75rem;
+  --space-4:1rem;    --space-5:1.25rem;--space-6:1.5rem;
+  --space-8:2rem;    --space-10:2.5rem;--space-12:3rem;
+  --space-16:4rem;
+  --radius-sm:0.375rem; --radius-md:0.5rem;
+  --radius-lg:0.75rem;  --radius-xl:1rem; --radius-full:9999px;
+  --shadow-md:0 4px 16px rgba(0,0,0,0.55);
+  --shadow-lg:0 12px 40px rgba(0,0,0,0.65);
+  --t:200ms cubic-bezier(0.16,1,0.3,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{
+  min-height:100dvh;
+  font-family:var(--font-body);
+  font-size:var(--text-base);
+  color:var(--color-text);
+  background:var(--color-bg);
+  overflow-x:hidden;
+}
+button{cursor:pointer;background:none;border:none;font:inherit;color:inherit}
+img,canvas{display:block;max-width:100%}
+input[type=range]{cursor:pointer}
+
+/* === MANDALA BG === */
+body::before{
+  content:'';position:fixed;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  width:900px;height:900px;
+  background:conic-gradient(from 0deg,transparent 0deg,rgba(201,149,42,0.015) 30deg,transparent 60deg,rgba(201,149,42,0.015) 90deg,transparent 120deg,rgba(201,149,42,0.015) 150deg,transparent 180deg,rgba(201,149,42,0.015) 210deg,transparent 240deg,rgba(201,149,42,0.015) 270deg,transparent 300deg,rgba(201,149,42,0.015) 330deg,transparent 360deg);
+  border-radius:50%;pointer-events:none;z-index:0;animation:mandalaRotate 120s linear infinite;
+}
+@keyframes mandalaRotate{to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+/* === HEADER === */
+.header{
+  position:sticky;top:0;z-index:100;
+  display:flex;align-items:center;gap:var(--space-4);
+  padding:var(--space-3) var(--space-6);
+  background:rgba(11,9,7,0.85);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--color-border);
+}
+.logo{display:flex;align-items:center;gap:var(--space-3);text-decoration:none;color:inherit}
+.logo-text{font-family:var(--font-display);font-size:var(--text-lg);color:var(--color-primary);letter-spacing:0.05em}
+.logo-sub{font-size:var(--text-xs);color:var(--color-text-faint);letter-spacing:0.08em;text-transform:uppercase}
+.header-actions{display:flex;align-items:center;gap:var(--space-2);margin-left:auto}
+.status-pill{
+  display:flex;align-items:center;gap:var(--space-2);
+  padding:var(--space-1) var(--space-3);
+  border-radius:var(--radius-full);
+  font-size:var(--text-xs);font-weight:500;letter-spacing:0.04em;
+  background:var(--color-surface-2);border:1px solid var(--color-border);
+  transition:all var(--t);
+}
+.status-dot{width:7px;height:7px;border-radius:50%;background:var(--color-text-faint);transition:background var(--t)}
+.status-pill.connected .status-dot{background:#4ade80;box-shadow:0 0 6px #4ade80}
+.status-pill.live .status-dot{background:var(--color-alpha);box-shadow:0 0 6px var(--color-alpha);animation:pulse-dot 1.5s ease-in-out infinite}
+.status-pill.demo .status-dot{background:var(--color-primary);box-shadow:0 0 6px var(--color-primary)}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:0.4}}
+
+.btn{
+  display:inline-flex;align-items:center;gap:var(--space-2);
+  padding:var(--space-2) var(--space-4);
+  border-radius:var(--radius-md);
+  font-size:var(--text-sm);font-weight:500;
+  transition:all var(--t);
+  white-space:nowrap;
+}
+.btn-primary{background:var(--color-primary);color:#0b0907}
+.btn-primary:hover{background:var(--color-primary-hover)}
+.btn-ghost{background:transparent;border:1px solid var(--color-border);color:var(--color-text-muted)}
+.btn-ghost:hover{background:var(--color-surface-2);color:var(--color-text);border-color:rgba(201,149,42,0.3)}
+.btn-sm{padding:var(--space-1) var(--space-3);font-size:var(--text-xs)}
+.btn-icon{padding:var(--space-2);border-radius:var(--radius-md)}
+
+/* === MAIN LAYOUT === */
+.main{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr 340px;gap:var(--space-5);
+  padding:var(--space-5) var(--space-6);
+  max-width:1400px;margin-inline:auto;
+  min-height:calc(100dvh - 56px);
+  align-content:start;
+}
+@media(max-width:900px){
+  .main{grid-template-columns:1fr;padding:var(--space-4)}
+}
+
+/* === CARDS === */
+.card{
+  background:var(--color-surface);
+  border:1px solid var(--color-border);
+  border-radius:var(--radius-xl);
+  overflow:hidden;
+  box-shadow:var(--shadow-md);
+}
+.card-header{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:var(--space-4) var(--space-5);
+  border-bottom:1px solid var(--color-divider);
+}
+.card-title{
+  font-family:var(--font-display);
+  font-size:var(--text-sm);
+  font-weight:500;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:var(--color-text-muted);
+}
+.card-body{padding:var(--space-5)}
+
+/* === VISUALIZATION PANEL === */
+.viz-panel{display:flex;flex-direction:column;gap:var(--space-4)}
+
+.canvas-wrap{
+  position:relative;
+  background:var(--color-surface-2);
+  border:1px solid var(--color-border);
+  border-radius:var(--radius-xl);
+  overflow:hidden;
+}
+.canvas-wrap canvas{width:100%!important;display:block}
+.canvas-overlay{
+  position:absolute;top:0;left:0;right:0;bottom:0;
+  display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:var(--space-3);
+  background:rgba(11,9,7,0.7);backdrop-filter:blur(4px);
+  transition:opacity var(--t);
+  pointer-events:none;
+}
+.canvas-overlay.hidden{opacity:0}
+.canvas-overlay-text{color:var(--color-text-muted);font-size:var(--text-sm);text-align:center}
+.canvas-label{
+  position:absolute;top:var(--space-3);left:var(--space-4);
+  font-family:var(--font-display);font-size:var(--text-xs);
+  color:var(--color-text-faint);letter-spacing:0.1em;text-transform:uppercase;
+}
+
+/* Band labels on spectrum */
+.band-labels{
+  display:flex;gap:var(--space-4);
+  padding:var(--space-2) var(--space-4) var(--space-3);
+}
+.band-badge{
+  display:flex;align-items:center;gap:var(--space-1);
+  font-size:var(--text-xs);color:var(--color-text-faint);
+}
+.band-dot{width:8px;height:8px;border-radius:50%}
+
+/* === RIGHT PANEL === */
+.right-panel{display:flex;flex-direction:column;gap:var(--space-4)}
+
+/* === BRAIN STATE CARD === */
+.brain-state-card .card-body{
+  display:flex;flex-direction:column;align-items:center;
+  gap:var(--space-5);padding:var(--space-6) var(--space-5);
+}
+.state-orb-wrap{position:relative;width:180px;height:180px}
+.state-orb-ring{
+  position:absolute;inset:0;border-radius:50%;
+  border:2px solid rgba(201,149,42,0.15);
+  animation:orb-ring 3s ease-in-out infinite;
+}
+.state-orb-ring:nth-child(2){animation-delay:-1s;inset:-10px;border-color:rgba(201,149,42,0.08)}
+.state-orb-ring:nth-child(3){animation-delay:-2s;inset:-22px;border-color:rgba(201,149,42,0.04)}
+@keyframes orb-ring{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.04);opacity:0.6}}
+.state-orb{
+  position:relative;z-index:2;
+  width:100%;height:100%;border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:var(--space-1);
+  background:var(--color-surface-2);
+  border:2px solid rgba(201,149,42,0.2);
+  transition:all 600ms cubic-bezier(0.16,1,0.3,1);
+  box-shadow:inset 0 0 30px rgba(0,0,0,0.4);
+}
+.state-orb.alpha{border-color:var(--color-alpha);box-shadow:0 0 40px var(--color-alpha-glow),inset 0 0 30px rgba(42,157,143,0.08)}
+.state-orb.beta{border-color:var(--color-beta);box-shadow:0 0 40px var(--color-beta-glow),inset 0 0 30px rgba(231,111,81,0.08)}
+.state-orb.theta{border-color:var(--color-theta);box-shadow:0 0 40px var(--color-theta-glow),inset 0 0 30px rgba(74,144,217,0.08)}
+.state-name{
+  font-family:var(--font-display);font-size:var(--text-xl);font-weight:600;
+  letter-spacing:0.05em;transition:color var(--t);
+}
+.state-desc{font-size:var(--text-xs);color:var(--color-text-muted);text-align:center;letter-spacing:0.05em}
+.state-orb.alpha .state-name{color:var(--color-alpha)}
+.state-orb.beta  .state-name{color:var(--color-beta)}
+.state-orb.theta .state-name{color:var(--color-theta)}
+
+/* Power meters */
+.power-meters{width:100%;display:flex;flex-direction:column;gap:var(--space-3)}
+.power-row{display:flex;flex-direction:column;gap:var(--space-1)}
+.power-row-header{display:flex;justify-content:space-between;align-items:center}
+.power-label{font-size:var(--text-xs);color:var(--color-text-muted);letter-spacing:0.05em}
+.power-value{font-size:var(--text-xs);font-weight:600;color:var(--color-text-faint);font-variant-numeric:tabular-nums}
+.power-track{height:5px;background:var(--color-surface-3);border-radius:var(--radius-full);overflow:hidden}
+.power-fill{height:100%;border-radius:var(--radius-full);transition:width 500ms ease;width:0%}
+.power-fill.alpha{background:var(--color-alpha)}
+.power-fill.beta{background:var(--color-beta)}
+.power-fill.theta{background:var(--color-theta)}
+
+/* === SESSION CARD === */
+.duration-chips{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-4)}
+.chip{
+  padding:var(--space-1) var(--space-3);
+  border-radius:var(--radius-full);
+  font-size:var(--text-xs);font-weight:500;
+  border:1px solid var(--color-border);
+  color:var(--color-text-muted);
+  cursor:pointer;transition:all var(--t);
+}
+.chip:hover{border-color:rgba(201,149,42,0.4);color:var(--color-text)}
+.chip.active{background:var(--color-primary-hl);border-color:var(--color-primary);color:var(--color-primary)}
+
+.timer-display{
+  text-align:center;
+  font-family:var(--font-display);
+  font-size:var(--text-xl);
+  font-variant-numeric:tabular-nums;
+  letter-spacing:0.08em;
+  color:var(--color-text);
+  padding:var(--space-3) 0 var(--space-4);
+}
+.timer-display.active{color:var(--color-primary)}
+
+.session-btn{
+  width:100%;padding:var(--space-3);
+  border-radius:var(--radius-lg);
+  font-family:var(--font-display);
+  font-size:var(--text-sm);font-weight:500;
+  letter-spacing:0.1em;text-transform:uppercase;
+  background:var(--color-primary);color:#0b0907;
+  transition:all var(--t);
+  position:relative;overflow:hidden;
+}
+.session-btn::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(255,255,255,0.1) 0%,transparent 60%);
+  pointer-events:none;
+}
+.session-btn:hover{background:var(--color-primary-hover);transform:translateY(-1px);box-shadow:0 4px 20px rgba(201,149,42,0.3)}
+.session-btn:active{transform:translateY(0)}
+.session-btn.active{background:transparent;border:1px solid var(--color-beta);color:var(--color-beta)}
+.session-btn.active:hover{background:rgba(231,111,81,0.1)}
+
+.progress-wrap{margin-top:var(--space-3);display:none}
+.progress-wrap.visible{display:block}
+.progress-track{height:4px;background:var(--color-surface-3);border-radius:var(--radius-full);overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--color-alpha),var(--color-primary));border-radius:var(--radius-full);transition:width 1s linear;width:0%}
+.progress-labels{display:flex;justify-content:space-between;margin-top:var(--space-2)}
+.progress-stat{font-size:var(--text-xs);color:var(--color-text-faint)}
+.progress-stat span{color:var(--color-text-muted);font-weight:500}
+
+/* === AUDIO CARD === */
+.audio-card .card-body{display:flex;flex-direction:column;gap:var(--space-4)}
+.audio-file-row{display:flex;align-items:center;gap:var(--space-3)}
+.file-btn{
+  display:flex;align-items:center;gap:var(--space-2);
+  padding:var(--space-2) var(--space-3);
+  border:1px dashed rgba(201,149,42,0.3);
+  border-radius:var(--radius-md);
+  font-size:var(--text-xs);color:var(--color-text-muted);
+  transition:all var(--t);cursor:pointer;
+}
+.file-btn:hover{border-color:var(--color-primary);color:var(--color-primary);background:var(--color-primary-hl)}
+.file-name{font-size:var(--text-xs);color:var(--color-text-faint);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.volume-row{display:flex;flex-direction:column;gap:var(--space-2)}
+.volume-label{display:flex;justify-content:space-between;align-items:center}
+.vol-name{font-size:var(--text-xs);color:var(--color-text-muted)}
+.vol-val{font-size:var(--text-xs);color:var(--color-text-faint);font-variant-numeric:tabular-nums;min-width:28px;text-align:right}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;
+  width:100%;height:4px;
+  background:var(--color-surface-3);
+  border-radius:var(--radius-full);outline:none;
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--color-primary);cursor:pointer;
+  transition:transform var(--t),box-shadow var(--t);
+}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.2);box-shadow:0 0 8px rgba(201,149,42,0.5)}
+
+.audio-status-row{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2)}
+.audio-indicator{
+  display:flex;align-items:center;gap:var(--space-2);
+  padding:var(--space-1) var(--space-3);
+  background:var(--color-surface-2);border-radius:var(--radius-full);
+  font-size:var(--text-xs);color:var(--color-text-faint);
+}
+.audio-dot{width:6px;height:6px;border-radius:50%;background:var(--color-text-faint)}
+.audio-indicator.playing .audio-dot{background:#4ade80;animation:pulse-dot 1s ease-in-out infinite}
+.audio-indicator.low-vol .audio-dot{background:var(--color-alpha);animation:pulse-dot 1.5s ease-in-out infinite}
+
+/* === TOAST === */
+.toast-container{
+  position:fixed;bottom:var(--space-6);right:var(--space-6);
+  z-index:999;display:flex;flex-direction:column;gap:var(--space-2);
+  pointer-events:none;
+}
+.toast{
+  padding:var(--space-3) var(--space-4);
+  background:var(--color-surface-2);
+  border:1px solid var(--color-border);
+  border-radius:var(--radius-lg);
+  font-size:var(--text-sm);
+  box-shadow:var(--shadow-lg);
+  animation:toast-in 300ms cubic-bezier(0.16,1,0.3,1) forwards;
+  max-width:320px;
+}
+.toast.out{animation:toast-out 250ms ease forwards}
+@keyframes toast-in{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)}}
+@keyframes toast-out{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(20px)}}
+
+/* === MEDITATION ACTIVE STATE === */
+.session-glow{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 80%,rgba(42,157,143,0.04) 0%,transparent 70%);
+  opacity:0;transition:opacity 1s ease;
+}
+.session-glow.active{opacity:1}
+.session-glow.beta{background:radial-gradient(ellipse at 50% 80%,rgba(231,111,81,0.04) 0%,transparent 70%)}
+
+/* browser compat notice */
+.compat-notice{
+  padding:var(--space-3) var(--space-6);
+  background:rgba(231,111,81,0.1);
+  border-bottom:1px solid rgba(231,111,81,0.3);
+  font-size:var(--text-xs);color:var(--color-text-muted);
+  text-align:center;display:none;
+}
+.compat-notice.show{display:block}
+
+/* Responsive */
+@media(max-width:600px){
+  .header{padding:var(--space-2) var(--space-3)}
+  .logo-sub{display:none}
+  .btn span{display:none}
+  .header-actions{gap:var(--space-1)}
+}
+</style>
+</head>
+<body>
+<div class="session-glow" id="sessionGlow"></div>
+
+<!-- Browser compat notice -->
+<div class="compat-notice" id="compatNotice">
+  ⚠ Web Serial API requires Chrome or Edge browser. Demo mode is available in all browsers.
+</div>
+
+<!-- Header -->
+<header class="header">
+  <a class="logo" href="#">
+    <!-- Om SVG Logo -->
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-label="NeuroDhyan Om Logo">
+      <circle cx="18" cy="18" r="17" stroke="#c9952a" stroke-width="1.2" opacity="0.6"/>
+      <circle cx="18" cy="18" r="13" stroke="#c9952a" stroke-width="0.6" opacity="0.3"/>
+      <!-- Om symbol path -->
+      <text x="18" y="24" text-anchor="middle" font-size="18" fill="#c9952a" font-family="serif" opacity="0.9">ॐ</text>
+    </svg>
+    <div>
+      <div class="logo-text">NeuroDhyan</div>
+      <div class="logo-sub">Brain State Analyzer</div>
+    </div>
+  </a>
+
+  <div class="header-actions">
+    <div class="status-pill" id="statusPill">
+      <div class="status-dot"></div>
+      <span id="statusText">Disconnected</span>
+    </div>
+    <button class="btn btn-ghost btn-sm" id="demoBtn" title="Demo Mode">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-14 9V3z"/></svg>
+      <span>Demo</span>
+    </button>
+    <button class="btn btn-primary btn-sm" id="connectBtn" title="Connect Arduino">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      <span>Connect</span>
+    </button>
+    <button class="btn btn-ghost btn-icon" id="bellPreview" title="Preview Bell Sound" aria-label="Preview bell sound">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Main -->
+<main class="main">
+
+  <!-- LEFT: Visualization -->
+  <div class="viz-panel">
+
+    <!-- Waveform -->
+    <div class="canvas-wrap card" style="height:200px">
+      <span class="canvas-label">EEG Waveform</span>
+      <canvas id="waveCanvas" height="200"></canvas>
+      <div class="canvas-overlay" id="waveOverlay">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5c554a" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        <div class="canvas-overlay-text">Connect Arduino or start Demo Mode<br>to see live EEG signal</div>
+      </div>
+    </div>
+
+    <!-- Frequency Spectrum -->
+    <div class="canvas-wrap card" style="height:180px">
+      <span class="canvas-label">Frequency Spectrum</span>
+      <canvas id="specCanvas" height="145"></canvas>
+      <div class="band-labels">
+        <div class="band-badge"><div class="band-dot" style="background:#5c554a"></div>Delta 1–4Hz</div>
+        <div class="band-badge"><div class="band-dot" style="background:var(--color-theta)"></div>Theta 4–8Hz</div>
+        <div class="band-badge"><div class="band-dot" style="background:var(--color-alpha)"></div>Alpha 8–12Hz</div>
+        <div class="band-badge"><div class="band-dot" style="background:var(--color-beta)"></div>Beta 12–30Hz</div>
+      </div>
+      <div class="canvas-overlay" id="specOverlay">
+        <div class="canvas-overlay-text">Frequency analysis will appear here</div>
+      </div>
+    </div>
+
+    <!-- Instructions / Serial setup -->
+    <div class="card" id="setupCard">
+      <div class="card-header">
+        <span class="card-title">Arduino Setup</span>
+        <button class="btn btn-ghost btn-sm" onclick="document.getElementById('setupCard').style.display='none'">✕</button>
+      </div>
+      <div class="card-body" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+        <div>
+          <div style="font-size:var(--text-sm);font-weight:500;margin-bottom:var(--space-2)">Arduino Sketch</div>
+          <pre style="background:var(--color-surface-2);padding:var(--space-3);border-radius:var(--radius-md);font-size:11px;color:var(--color-text-muted);overflow:auto;border:1px solid var(--color-border)">void setup() {
+  Serial.begin(115200);
+}
+
+// Send 256 samples/sec
+void loop() {
+  static unsigned long last = 0;
+  if (millis() - last >= 4) {
+    Serial.println(analogRead(A0));
+    last = millis();
+  }
+}</pre>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);font-weight:500;margin-bottom:var(--space-2)">Wiring Notes</div>
+          <ul style="font-size:var(--text-xs);color:var(--color-text-muted);display:flex;flex-direction:column;gap:var(--space-2);list-style:none">
+            <li>• Electrode amplifier output → Arduino A0</li>
+            <li>• Baud rate: 115200</li>
+            <li>• Send raw ADC values (0–1023), newline-delimited</li>
+            <li>• Sample rate: 256 Hz (one sample every 4 ms)</li>
+            <li>• Use Chrome or Edge for Web Serial API</li>
+          </ul>
+          <div style="margin-top:var(--space-3);display:flex;align-items:center;gap:var(--space-2)">
+            <label style="font-size:var(--text-xs);color:var(--color-text-muted)">Baud Rate:</label>
+            <select id="baudSelect" style="background:var(--color-surface-2);border:1px solid var(--color-border);color:var(--color-text);border-radius:var(--radius-sm);padding:2px 6px;font-size:var(--text-xs)">
+              <option value="9600">9600</option>
+              <option value="115200" selected>115200</option>
+              <option value="57600">57600</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT: Controls -->
+  <div class="right-panel">
+
+    <!-- Brain State Card -->
+    <div class="card brain-state-card">
+      <div class="card-header">
+        <span class="card-title">Brain State</span>
+        <span class="audio-indicator" id="stateAudioIndicator">
+          <div class="audio-dot"></div>
+          <span id="stateAudioText">Idle</span>
+        </span>
+      </div>
+      <div class="card-body">
+        <div class="state-orb-wrap">
+          <div class="state-orb-ring"></div>
+          <div class="state-orb-ring"></div>
+          <div class="state-orb-ring"></div>
+          <div class="state-orb" id="stateOrb">
+            <div class="state-name" id="stateName">—</div>
+            <div class="state-desc" id="stateDesc">Awaiting signal</div>
+          </div>
+        </div>
+        <div class="power-meters">
+          <div class="power-row">
+            <div class="power-row-header">
+              <span class="power-label">Alpha (8–12 Hz) — Meditative</span>
+              <span class="power-value" id="alphaPct">0%</span>
+            </div>
+            <div class="power-track"><div class="power-fill alpha" id="alphaBar"></div></div>
+          </div>
+          <div class="power-row">
+            <div class="power-row-header">
+              <span class="power-label">Beta (12–30 Hz) — Active/Stress</span>
+              <span class="power-value" id="betaPct">0%</span>
+            </div>
+            <div class="power-track"><div class="power-fill beta" id="betaBar"></div></div>
+          </div>
+          <div class="power-row">
+            <div class="power-row-header">
+              <span class="power-label">Theta (4–8 Hz) — Deep/Drowsy</span>
+              <span class="power-value" id="thetaPct">0%</span>
+            </div>
+            <div class="power-track"><div class="power-fill theta" id="thetaBar"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Session Card -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Meditation Session</span>
+        <span id="sessionBadge" style="font-size:var(--text-xs);color:var(--color-text-faint)">Select duration</span>
+      </div>
+      <div class="card-body">
+        <div class="duration-chips" id="durationChips">
+          <div class="chip" data-min="1">1 min</div>
+          <div class="chip active" data-min="5">5 min</div>
+          <div class="chip" data-min="10">10 min</div>
+          <div class="chip" data-min="15">15 min</div>
+          <div class="chip" data-min="20">20 min</div>
+          <div class="chip" data-min="30">30 min</div>
+        </div>
+        <div class="timer-display" id="timerDisplay">05:00</div>
+        <button class="session-btn" id="sessionBtn">
+          ▶ &nbsp; Start Meditation
+        </button>
+        <div class="progress-wrap" id="progressWrap">
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="progress-labels">
+            <div class="progress-stat">Alpha: <span id="alphaTimeLabel">0s</span></div>
+            <div class="progress-stat">Beta: <span id="betaTimeLabel">0s</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Audio Card -->
+    <div class="card audio-card">
+      <div class="card-header">
+        <span class="card-title">Audio Settings</span>
+        <div class="audio-indicator" id="audioPlayIndicator">
+          <div class="audio-dot"></div>
+          <span id="audioPlayText">Silent</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <!-- Chant upload -->
+        <div>
+          <div style="font-size:var(--text-xs);color:var(--color-text-muted);margin-bottom:var(--space-2)">Radha Radha Chant (Audio File)</div>
+          <div class="audio-file-row">
+            <label class="file-btn" for="chantFile">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              Upload
+            </label>
+            <span class="file-name" id="chantFileName">No file selected (demo drone plays)</span>
+            <input type="file" id="chantFile" accept="audio/*" style="display:none">
+          </div>
+        </div>
+        <!-- Volumes -->
+        <div class="volume-row">
+          <div class="volume-label">
+            <span class="vol-name">🔔 Bell Volume</span>
+            <span class="vol-val" id="bellVolLabel">80%</span>
+          </div>
+          <input type="range" id="bellVolSlider" min="0" max="100" value="80">
+        </div>
+        <div class="volume-row">
+          <div class="volume-label">
+            <span class="vol-name">♪ Chant Volume (Normal)</span>
+            <span class="vol-val" id="chantVolLabel">75%</span>
+          </div>
+          <input type="range" id="chantVolSlider" min="0" max="100" value="75">
+        </div>
+        <div class="volume-row">
+          <div class="volume-label">
+            <span class="vol-name">♪ Chant Volume (Alpha — Meditative)</span>
+            <span class="vol-val" id="chantAlphaVolLabel">25%</span>
+          </div>
+          <input type="range" id="chantAlphaVolSlider" min="0" max="100" value="25">
+        </div>
+        <!-- Status row -->
+        <div class="audio-status-row" style="margin-top:var(--space-1)">
+          <div style="font-size:var(--text-xs);color:var(--color-text-faint)">
+            Alpha → quiet chant &nbsp;|&nbsp; Beta → soft bell reminder
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Toast container -->
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+/* ================================================================
+   NEURODHYAN — Brain State Meditation Analyzer
+   Web Serial API + Web Audio API + Canvas FFT Visualization
+   ================================================================ */
+
+'use strict';
+
+/* ── CONFIG ─────────────────────────────────────────────────── */
+const CFG = {
+  SAMPLE_RATE: 256,   // Hz — must match Arduino sketch
+  FFT_SIZE:    256,   // samples (1 second at 256 Hz)
+  UPDATE_MS:   100,   // UI refresh interval
+  // Frequency bands (Hz)
+  DELTA:  [1,  4],
+  THETA:  [4,  8],
+  ALPHA:  [8,  12],
+  BETA:   [12, 30],
+  // State detection smoothing (0=instant, 0.9=very smooth)
+  SMOOTH: 0.75,
+  // Bell reminder interval during beta (seconds)
+  BETA_BELL_INTERVAL: 20,
+};
+
+/* ── STATE ───────────────────────────────────────────────────── */
+const S = {
+  connected: false,
+  demoMode:  false,
+  live:      false,
+  meditating: false,
+  sessionDuration: 5 * 60,
+  sessionStart: 0,
+  sessionTimeLeft: 0,
+  sessionAlphaTime: 0,
+  sessionBetaTime:  0,
+  lastStateSwitch: 0,
+  lastBetaBell:    0,
+  brainState: 'unknown',
+  prevBrainState: 'unknown',
+  // Smoothed band powers (0–1)
+  alpha: 0, beta: 0, theta: 0, delta: 0,
+  // Raw sample ring buffer
+  sampleBuf: new Float64Array(CFG.FFT_SIZE),
+  sampleIdx:  0,
+  samplesFilled: 0,
+  // Waveform display buffer (2 seconds)
+  waveBuf: new Float64Array(CFG.SAMPLE_RATE * 2),
+  waveIdx: 0,
+  // Serial
+  port: null,
+  reader: null,
+  // Audio
+  audioCtx: null,
+  chantGain: null,
+  chantSource: null,
+  chantBuffer: null,
+  chantDrone: null,  // synthesized fallback
+  chantTargetVol: 0,
+  chantCurrentVol: 0,
+  bellGain: null,
+  // Demo
+  demoGen: null,
+  demoInterval: null,
+  // Session timer
+  sessionInterval: null,
+  // UI state
+  selectedDuration: 5,
+};
+
+/* ── FFT ENGINE ──────────────────────────────────────────────── */
+function computeFFT(input) {
+  const N = input.length;
+  const real = new Float64Array(N);
+  const imag = new Float64Array(N);
+  // Apply Hanning window + copy
+  for (let i = 0; i < N; i++) {
+    const w = 0.5 * (1 - Math.cos(2 * Math.PI * i / (N - 1)));
+    real[i] = input[i] * w;
+  }
+  // Bit-reversal permutation
+  for (let i = 1, j = 0; i < N; i++) {
+    let bit = N >> 1;
+    for (; j & bit; bit >>= 1) j ^= bit;
+    j ^= bit;
+    if (i < j) { [real[i],real[j]]=[real[j],real[i]] }
+  }
+  // Cooley-Tukey DIT butterfly
+  for (let len = 2; len <= N; len <<= 1) {
+    const ang = -2 * Math.PI / len;
+    const wR = Math.cos(ang), wI = Math.sin(ang);
+    for (let i = 0; i < N; i += len) {
+      let uR = 1, uI = 0;
+      const half = len >> 1;
+      for (let k = 0; k < half; k++) {
+        const a = i+k, b = i+k+half;
+        const vR = real[b]*uR - imag[b]*uI;
+        const vI = real[b]*uI + imag[b]*uR;
+        real[b] = real[a]-vR; imag[b] = imag[a]-vI;
+        real[a] += vR;        imag[a] += vI;
+        const tR = uR*wR - uI*wI;
+        uI = uR*wI + uI*wR; uR = tR;
+      }
+    }
+  }
+  // Magnitude spectrum (one-sided)
+  const mag = new Float64Array(N / 2);
+  for (let i = 1; i < N / 2; i++) {
+    mag[i] = Math.sqrt(real[i]*real[i] + imag[i]*imag[i]) / N;
+  }
+  return mag;
+}
+
+function bandPower(mag, fLow, fHigh) {
+  const res = CFG.SAMPLE_RATE / CFG.FFT_SIZE;
+  const lo  = Math.max(1, Math.round(fLow  / res));
+  const hi  = Math.min(mag.length - 1, Math.round(fHigh / res));
+  let p = 0;
+  for (let i = lo; i <= hi; i++) p += mag[i] * mag[i];
+  return p;
+}
+
+/* ── SAMPLE PROCESSING ───────────────────────────────────────── */
+function processSample(raw) {
+  const centered = raw - 512;       // zero-center ADC
+  const normalized = centered / 512; // −1 … +1
+  // Ring buffer
+  S.sampleBuf[S.sampleIdx] = normalized;
+  S.sampleIdx = (S.sampleIdx + 1) % CFG.FFT_SIZE;
+  if (S.samplesFilled < CFG.FFT_SIZE) S.samplesFilled++;
+  // Waveform buffer
+  S.waveBuf[S.waveIdx] = normalized;
+  S.waveIdx = (S.waveIdx + 1) % S.waveBuf.length;
+}
+
+function analyzeSpectrum() {
+  if (S.samplesFilled < CFG.FFT_SIZE) return null;
+  // De-ring the buffer (oldest-first)
+  const ordered = new Float64Array(CFG.FFT_SIZE);
+  for (let i = 0; i < CFG.FFT_SIZE; i++) {
+    ordered[i] = S.sampleBuf[(S.sampleIdx + i) % CFG.FFT_SIZE];
+  }
+  const mag = computeFFT(ordered);
+  const d = bandPower(mag, ...CFG.DELTA);
+  const t = bandPower(mag, ...CFG.THETA);
+  const a = bandPower(mag, ...CFG.ALPHA);
+  const b = bandPower(mag, ...CFG.BETA);
+  const total = d + t + a + b + 1e-10;
+  // Smooth
+  const sm = CFG.SMOOTH;
+  S.delta = sm*S.delta + (1-sm)*(d/total);
+  S.theta = sm*S.theta + (1-sm)*(t/total);
+  S.alpha = sm*S.alpha + (1-sm)*(a/total);
+  S.beta  = sm*S.beta  + (1-sm)*(b/total);
+  // Determine state
+  const prev = S.brainState;
+  if      (S.alpha > S.beta && S.alpha > S.theta && S.alpha > 0.25) S.brainState = 'alpha';
+  else if (S.beta > S.alpha && S.beta  > 0.25)                      S.brainState = 'beta';
+  else if (S.theta > S.alpha && S.theta > 0.25)                     S.brainState = 'theta';
+  else                                                               S.brainState = 'mixed';
+  S.prevBrainState = prev;
+  return mag;
+}
+
+/* ── DEMO SIGNAL GENERATOR ───────────────────────────────────── */
+class DemoGen {
+  constructor() {
+    this.t = 0; this.state = 'alpha'; this.stateTimer = 0;
+    this.nextSwitch = 10 + Math.random() * 8;
+  }
+  next() {
+    this.t += 1 / CFG.SAMPLE_RATE;
+    this.stateTimer += 1 / CFG.SAMPLE_RATE;
+    if (this.stateTimer > this.nextSwitch) {
+      this.state = this.state === 'alpha' ? 'beta' : 'alpha';
+      this.stateTimer = 0;
+      this.nextSwitch = 8 + Math.random() * 10;
+    }
+    const noise = () => (Math.random() - 0.5) * 0.15;
+    if (this.state === 'alpha') {
+      return Math.round(512 +
+        180 * Math.sin(2*Math.PI*10*this.t) +
+         80 * Math.sin(2*Math.PI*8.5*this.t) +
+         40 * Math.sin(2*Math.PI*20*this.t) +
+         30 * noise() * 512);
+    } else {
+      return Math.round(512 +
+        160 * Math.sin(2*Math.PI*20*this.t) +
+         90 * Math.sin(2*Math.PI*25*this.t) +
+         50 * Math.sin(2*Math.PI*10*this.t) +
+         50 * noise() * 512);
+    }
+  }
+}
+
+/* ── AUDIO ENGINE ────────────────────────────────────────────── */
+function ensureAudioCtx() {
+  if (!S.audioCtx) {
+    S.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    S.bellGain  = S.audioCtx.createGain();
+    S.chantGain = S.audioCtx.createGain();
+    S.bellGain.connect(S.audioCtx.destination);
+    S.chantGain.connect(S.audioCtx.destination);
+    S.chantGain.gain.value = 0;
+  }
+  if (S.audioCtx.state === 'suspended') S.audioCtx.resume();
+}
+
+function playBell(lowVol = false) {
+  ensureAudioCtx();
+  const ctx = S.audioCtx;
+  const vol = (document.getElementById('bellVolSlider').value / 100) * (lowVol ? 0.35 : 1.0);
+  // Temple bell: strike + hum tones
+  const components = [
+    { f: 220,  g: 0.9, d: 5.0 },  // hum
+    { f: 440,  g: 1.0, d: 4.0 },  // nominal
+    { f: 880,  g: 0.55,d: 2.5 },  // quint
+    { f: 1210, g: 0.4, d: 1.5 },  // decime
+    { f: 2640, g: 0.2, d: 0.6 },  // strike tone
+  ];
+  const master = ctx.createGain();
+  master.gain.value = vol * 0.4;
+  master.connect(S.bellGain);
+  const now = ctx.currentTime;
+  components.forEach(({ f, g, d }) => {
+    const osc  = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = f;
+    gain.gain.setValueAtTime(g, now);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + d);
+    osc.connect(gain); gain.connect(master);
+    osc.start(now); osc.stop(now + d + 0.05);
+  });
+}
+
+function startDrone() {
+  if (!S.audioCtx) return;
+  stopDrone();
+  // Harmonium-like Sa–Pa drone
+  const ctx = S.audioCtx;
+  const drones = [];
+  const freqs = [130.81, 196.00, 261.63, 392.00]; // C3 G3 C4 G4
+  freqs.forEach(f => {
+    const osc  = ctx.createOscillator();
+    const filt = ctx.createBiquadFilter();
+    const gain = ctx.createGain();
+    osc.type = 'sawtooth';
+    osc.frequency.value = f;
+    filt.type = 'lowpass';
+    filt.frequency.value = 600;
+    filt.Q.value = 2;
+    gain.gain.value = 0.15;
+    osc.connect(filt); filt.connect(gain); gain.connect(S.chantGain);
+    osc.start();
+    drones.push(osc);
+  });
+  S.chantDrone = drones;
+}
+
+function stopDrone() {
+  if (S.chantDrone) {
+    S.chantDrone.forEach(o => { try { o.stop(); } catch(e){} });
+    S.chantDrone = null;
+  }
+}
+
+function startChant() {
+  ensureAudioCtx();
+  if (S.chantBuffer) {
+    // Real audio file
+    if (S.chantSource) { try { S.chantSource.stop(); } catch(e){} }
+    const src = S.audioCtx.createBufferSource();
+    src.buffer = S.chantBuffer;
+    src.loop = true;
+    src.connect(S.chantGain);
+    src.start();
+    S.chantSource = src;
+  } else {
+    // Fallback: synthesized drone
+    startDrone();
+  }
+}
+
+function stopChant() {
+  if (S.chantSource) { try { S.chantSource.stop(); } catch(e){} S.chantSource = null; }
+  stopDrone();
+  if (S.chantGain) S.chantGain.gain.setTargetAtTime(0, S.audioCtx.currentTime, 0.3);
+}
+
+function setChantVolume(targetNorm, fadeTime = 1.5) {
+  if (!S.chantGain) return;
+  S.chantGain.gain.setTargetAtTime(targetNorm, S.audioCtx.currentTime, fadeTime / 3);
+}
+
+/* ── VISUALIZATION ───────────────────────────────────────────── */
+const waveCanvas  = document.getElementById('waveCanvas');
+const specCanvas  = document.getElementById('specCanvas');
+const waveCtx     = waveCanvas.getContext('2d');
+const specCtx     = specCanvas.getContext('2d');
+
+function resizeCanvases() {
+  const w1 = waveCanvas.parentElement.clientWidth;
+  waveCanvas.width  = w1;  waveCanvas.height = 200;
+  const w2 = specCanvas.parentElement.clientWidth;
+  specCanvas.width  = w2;  specCanvas.height = 145;
+}
+resizeCanvases();
+window.addEventListener('resize', resizeCanvases);
+
+let lastFFTMag = null;
+let animFrame = null;
+
+function drawWaveform() {
+  const W = waveCanvas.width, H = waveCanvas.height;
+  waveCtx.clearRect(0, 0, W, H);
+  waveCtx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--color-surface-2').trim() || '#1a1612';
+  waveCtx.fillRect(0, 0, W, H);
+  if (!S.live) return;
+  const bufLen = S.waveBuf.length;
+  const stateColor = S.brainState === 'alpha' ? '#2a9d8f'
+                   : S.brainState === 'beta'  ? '#e76f51'
+                   : S.brainState === 'theta' ? '#4a90d9'
+                   : '#5c554a';
+  // Grid lines
+  waveCtx.strokeStyle = 'rgba(201,149,42,0.06)';
+  waveCtx.lineWidth = 1;
+  for (let y = 0.25; y < 1; y += 0.25) {
+    waveCtx.beginPath(); waveCtx.moveTo(0, H*y); waveCtx.lineTo(W, H*y); waveCtx.stroke();
+  }
+  // Waveform
+  waveCtx.strokeStyle = stateColor;
+  waveCtx.lineWidth = 1.5;
+  waveCtx.shadowColor = stateColor;
+  waveCtx.shadowBlur = 4;
+  waveCtx.beginPath();
+  for (let i = 0; i < W; i++) {
+    const bi = (S.waveIdx - W + i + bufLen) % bufLen;
+    const v  = S.waveBuf[bi];
+    const x  = i;
+    const y  = H/2 - v * (H * 0.42);
+    i === 0 ? waveCtx.moveTo(x, y) : waveCtx.lineTo(x, y);
+  }
+  waveCtx.stroke();
+  waveCtx.shadowBlur = 0;
+}
+
+function drawSpectrum(mag) {
+  const W = specCanvas.width, H = specCanvas.height;
+  specCtx.clearRect(0, 0, W, H);
+  specCtx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--color-surface-2').trim() || '#1a1612';
+  specCtx.fillRect(0, 0, W, H);
+  if (!mag) return;
+  const maxFreq = 35; // Hz to display
+  const freqRes = CFG.SAMPLE_RATE / CFG.FFT_SIZE;
+  const maxBin  = Math.ceil(maxFreq / freqRes);
+  const barW    = W / maxBin;
+  // Find max for normalization
+  let maxMag = 0;
+  for (let i = 1; i < maxBin; i++) if (mag[i] > maxMag) maxMag = mag[i];
+  if (maxMag < 1e-6) return;
+  for (let i = 1; i < maxBin; i++) {
+    const f = i * freqRes;
+    const h = (mag[i] / maxMag) * (H - 8);
+    const x = (i-1) * barW;
+    // Color by band
+    let color;
+    if      (f >= CFG.ALPHA[0] && f <= CFG.ALPHA[1]) color = '#2a9d8f';
+    else if (f >= CFG.BETA[0]  && f <= CFG.BETA[1])  color = '#e76f51';
+    else if (f >= CFG.THETA[0] && f <= CFG.THETA[1]) color = '#4a90d9';
+    else color = '#3a3530';
+    specCtx.fillStyle = color;
+    specCtx.fillRect(x, H - h, Math.max(barW - 1, 1), h);
+    // Glow for active band
+    if ((S.brainState === 'alpha' && f >= CFG.ALPHA[0] && f <= CFG.ALPHA[1]) ||
+        (S.brainState === 'beta'  && f >= CFG.BETA[0]  && f <= CFG.BETA[1])) {
+      specCtx.fillStyle = color + '40';
+      specCtx.fillRect(x, H - h - 4, Math.max(barW - 1, 1), 4);
+    }
+  }
+  // Band markers
+  const bands = [
+    { f: CFG.THETA[1], label: '8', color: 'rgba(201,149,42,0.3)' },
+    { f: CFG.ALPHA[1], label: '12', color: 'rgba(201,149,42,0.3)' },
+    { f: CFG.BETA[1],  label: '30', color: 'rgba(201,149,42,0.2)' },
+  ];
+  bands.forEach(({ f, label, color }) => {
+    const x = Math.round((f / freqRes - 1) * barW);
+    specCtx.strokeStyle = color; specCtx.lineWidth = 1;
+    specCtx.setLineDash([3, 3]);
+    specCtx.beginPath(); specCtx.moveTo(x, 0); specCtx.lineTo(x, H);
+    specCtx.stroke(); specCtx.setLineDash([]);
+    specCtx.fillStyle = 'rgba(201,149,42,0.5)';
+    specCtx.font = '9px DM Sans, sans-serif';
+    specCtx.fillText(label+'Hz', x + 2, 10);
+  });
+}
+
+/* ── UI UPDATE LOOP ──────────────────────────────────────────── */
+function updateLoop() {
+  // Analyze
+  const mag = analyzeSpectrum();
+  if (mag) lastFFTMag = mag;
+
+  // Draw
+  drawWaveform();
+  drawSpectrum(lastFFTMag);
+
+  // Update state orb
+  updateStateUI();
+
+  // Handle session audio logic
+  if (S.meditating) handleSessionAudio();
+
+  animFrame = setTimeout(updateLoop, CFG.UPDATE_MS);
+}
+
+function updateStateUI() {
+  const orb   = document.getElementById('stateOrb');
+  const name  = document.getElementById('stateName');
+  const desc  = document.getElementById('stateDesc');
+  const aBar  = document.getElementById('alphaBar');
+  const bBar  = document.getElementById('betaBar');
+  const tBar  = document.getElementById('thetaBar');
+  const aPct  = document.getElementById('alphaPct');
+  const bPct  = document.getElementById('betaPct');
+  const tPct  = document.getElementById('thetaPct');
+
+  const total = S.alpha + S.beta + S.theta + 1e-10;
+  const ap = Math.round(S.alpha/total*100);
+  const bp = Math.round(S.beta /total*100);
+  const tp = Math.round(S.theta/total*100);
+
+  aBar.style.width = ap + '%'; aPct.textContent = ap + '%';
+  bBar.style.width = bp + '%'; bPct.textContent = bp + '%';
+  tBar.style.width = tp + '%'; tPct.textContent = tp + '%';
+
+  orb.className = 'state-orb';
+  const glow = document.getElementById('sessionGlow');
+
+  if (!S.live) {
+    name.textContent = '—'; desc.textContent = 'Awaiting signal'; return;
+  }
+  switch (S.brainState) {
+    case 'alpha':
+      orb.classList.add('alpha');
+      name.textContent  = 'ALPHA';
+      desc.textContent  = 'Meditative · Calm';
+      glow.className = 'session-glow' + (S.meditating ? ' active' : '');
+      break;
+    case 'beta':
+      orb.classList.add('beta');
+      name.textContent  = 'BETA';
+      desc.textContent  = 'Active · Alert / Stressed';
+      if (S.meditating) { glow.className = 'session-glow active beta'; }
+      break;
+    case 'theta':
+      orb.classList.add('theta');
+      name.textContent  = 'THETA';
+      desc.textContent  = 'Deep Relaxation · Drowsy';
+      break;
+    default:
+      name.textContent  = 'MIXED';
+      desc.textContent  = 'Analyzing…';
+  }
+}
+
+/* ── SESSION AUDIO LOGIC ─────────────────────────────────────── */
+function handleSessionAudio() {
+  const now = Date.now() / 1000;
+  // Track time per state
+  const dt = CFG.UPDATE_MS / 1000;
+  if (S.brainState === 'alpha' || S.brainState === 'theta') {
+    S.sessionAlphaTime += dt;
+  } else if (S.brainState === 'beta') {
+    S.sessionBetaTime += dt;
+  }
+  // Volume control
+  const chantNorm = document.getElementById('chantVolSlider').value / 100;
+  const chantAlpha = document.getElementById('chantAlphaVolSlider').value / 100;
+  if (S.brainState === 'alpha' || S.brainState === 'theta') {
+    // Lower volume on alpha
+    setChantVolume(chantAlpha, 2.0);
+    document.getElementById('stateAudioIndicator').className = 'audio-indicator low-vol';
+    document.getElementById('stateAudioText').textContent = 'Alpha · Quiet chant';
+  } else {
+    // Restore volume
+    setChantVolume(chantNorm, 2.0);
+    document.getElementById('stateAudioIndicator').className = 'audio-indicator playing';
+    document.getElementById('stateAudioText').textContent = 'Beta · Chant active';
+  }
+  // Beta bell reminder
+  if (S.brainState === 'beta' && (now - S.lastBetaBell) > CFG.BETA_BELL_INTERVAL) {
+    playBell(true); // soft bell
+    S.lastBetaBell = now;
+    showToast('🔔 Gently return to your breath…', 3000);
+  }
+  // State change notification
+  if (S.brainState !== S.prevBrainState && S.samplesFilled >= CFG.FFT_SIZE) {
+    if (S.brainState === 'alpha' && S.prevBrainState === 'beta') {
+      showToast('✨ Entering meditative state', 2500);
+    } else if (S.brainState === 'beta' && S.prevBrainState === 'alpha') {
+      showToast('⚡ Mind became active', 2500);
+    }
+    S.prevBrainState = S.brainState;
+  }
+  // Update stats
+  document.getElementById('alphaTimeLabel').textContent = fmtSec(S.sessionAlphaTime);
+  document.getElementById('betaTimeLabel').textContent  = fmtSec(S.sessionBetaTime);
+}
+
+function fmtSec(s) {
+  if (s < 60) return Math.round(s) + 's';
+  return Math.floor(s/60) + 'm ' + (Math.round(s)%60) + 's';
+}
+
+/* ── SESSION MANAGEMENT ──────────────────────────────────────── */
+function startSession() {
+  ensureAudioCtx();
+  S.meditating = true;
+  S.sessionStart = Date.now();
+  S.sessionTimeLeft = S.sessionDuration;
+  S.sessionAlphaTime = 0;
+  S.sessionBetaTime  = 0;
+  S.lastBetaBell     = Date.now()/1000;
+  S.prevBrainState   = S.brainState;
+
+  const btn = document.getElementById('sessionBtn');
+  btn.textContent = '■  Stop Session';
+  btn.classList.add('active');
+  document.getElementById('progressWrap').classList.add('visible');
+  document.getElementById('sessionBadge').textContent = 'Active';
+  document.getElementById('durationChips').style.opacity = '0.4';
+  document.getElementById('durationChips').style.pointerEvents = 'none';
+
+  // Bell → wait → chant
+  playBell(false);
+  showToast('🔔 Session begins. Find your stillness…', 4000);
+  setTimeout(() => {
+    startChant();
+    const chantNorm = document.getElementById('chantVolSlider').value / 100;
+    setChantVolume(chantNorm, 1.5);
+    document.getElementById('audioPlayIndicator').className = 'audio-indicator playing';
+    document.getElementById('audioPlayText').textContent = 'Chant playing';
+  }, 1800);
+
+  S.sessionInterval = setInterval(tickSession, 1000);
+}
+
+function tickSession() {
+  S.sessionTimeLeft--;
+  const dur = S.sessionDuration;
+  const left = S.sessionTimeLeft;
+  // Update timer
+  document.getElementById('timerDisplay').textContent = fmtTimer(left);
+  document.getElementById('timerDisplay').classList.add('active');
+  // Progress bar
+  const pct = ((dur - left) / dur) * 100;
+  document.getElementById('progressFill').style.width = pct + '%';
+  if (left <= 0) endSession();
+}
+
+function endSession() {
+  clearInterval(S.sessionInterval);
+  S.meditating = false;
+  // End bell
+  stopChant();
+  setTimeout(() => playBell(false), 300);
+  showToast('🕊 Session complete. Namaste.', 5000);
+  const btn = document.getElementById('sessionBtn');
+  btn.textContent = '▶  Start Meditation';
+  btn.classList.remove('active');
+  document.getElementById('timerDisplay').classList.remove('active');
+  document.getElementById('timerDisplay').textContent = fmtTimer(S.sessionDuration);
+  document.getElementById('progressWrap').classList.remove('visible');
+  document.getElementById('sessionBadge').textContent = 'Select duration';
+  document.getElementById('durationChips').style.opacity = '';
+  document.getElementById('durationChips').style.pointerEvents = '';
+  document.getElementById('audioPlayIndicator').className = 'audio-indicator';
+  document.getElementById('audioPlayText').textContent = 'Silent';
+  document.getElementById('stateAudioIndicator').className = 'audio-indicator';
+  document.getElementById('stateAudioText').textContent = 'Idle';
+  document.getElementById('sessionGlow').className = 'session-glow';
+}
+
+function fmtTimer(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return String(m).padStart(2,'0') + ':' + String(sec).padStart(2,'0');
+}
+
+/* ── SERIAL API ──────────────────────────────────────────────── */
+async function connectSerial() {
+  if (!('serial' in navigator)) {
+    showToast('⚠ Web Serial not supported. Use Chrome/Edge or try Demo mode.', 5000);
+    document.getElementById('compatNotice').classList.add('show');
+    return;
+  }
+  try {
+    const baud = parseInt(document.getElementById('baudSelect').value);
+    S.port = await navigator.serial.requestPort();
+    await S.port.open({ baudRate: baud });
+    S.connected = true;
+    S.live = true;
+    setStatus('live', 'Live');
+    showToast('✅ Arduino connected at ' + baud + ' baud', 3000);
+    document.getElementById('waveOverlay').classList.add('hidden');
+    document.getElementById('specOverlay').classList.add('hidden');
+    readSerialLoop();
+  } catch(e) {
+    if (e.name !== 'NotFoundError') showToast('Connection failed: ' + e.message, 4000);
+  }
+}
+
+async function readSerialLoop() {
+  const decoder = new TextDecoder();
+  let buf = '';
+  try {
+    while (S.port.readable) {
+      S.reader = S.port.readable.getReader();
+      try {
+        while (true) {
+          const { value, done } = await S.reader.read();
+          if (done) break;
+          buf += decoder.decode(value, { stream: true });
+          const lines = buf.split('\n');
+          buf = lines.pop();
+          for (const line of lines) {
+            const v = parseInt(line.trim());
+            if (!isNaN(v) && v >= 0 && v <= 1023) processSample(v);
+          }
+        }
+      } finally {
+        S.reader.releaseLock();
+      }
+    }
+  } catch(e) {
+    showToast('📡 Arduino disconnected', 3000);
+  }
+  S.connected = false; S.live = false;
+  setStatus('disconnected', 'Disconnected');
+}
+
+/* ── DEMO MODE ───────────────────────────────────────────────── */
+function startDemo() {
+  if (S.demoMode) { stopDemo(); return; }
+  S.demoGen = new DemoGen();
+  S.demoMode = true; S.live = true;
+  setStatus('demo', 'Demo');
+  document.getElementById('demoBtn').style.background = 'var(--color-primary-hl)';
+  document.getElementById('demoBtn').style.borderColor = 'var(--color-primary)';
+  document.getElementById('waveOverlay').classList.add('hidden');
+  document.getElementById('specOverlay').classList.add('hidden');
+  showToast('▶ Demo mode active — simulated EEG signal', 3000);
+  // Push samples at sample rate
+  S.demoInterval = setInterval(() => {
+    // Push ~10 samples per tick (10 ticks/sec × 25 samples = 250/sec ≈ 256 Hz)
+    for (let i = 0; i < 26; i++) processSample(S.demoGen.next());
+  }, 100);
+}
+
+function stopDemo() {
+  clearInterval(S.demoInterval);
+  S.demoMode = false; S.live = false;
+  setStatus('disconnected', 'Disconnected');
+  document.getElementById('demoBtn').style.background = '';
+  document.getElementById('demoBtn').style.borderColor = '';
+  document.getElementById('waveOverlay').classList.remove('hidden');
+  document.getElementById('specOverlay').classList.remove('hidden');
+}
+
+/* ── TOAST ───────────────────────────────────────────────────── */
+function showToast(msg, duration = 3000) {
+  const container = document.getElementById('toastContainer');
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.textContent = msg;
+  container.appendChild(el);
+  setTimeout(() => {
+    el.classList.add('out');
+    el.addEventListener('animationend', () => el.remove());
+  }, duration);
+}
+
+/* ── STATUS ──────────────────────────────────────────────────── */
+function setStatus(type, label) {
+  const pill = document.getElementById('statusPill');
+  const text = document.getElementById('statusText');
+  pill.className = 'status-pill ' + type;
+  text.textContent = label;
+}
+
+/* ── EVENT LISTENERS ─────────────────────────────────────────── */
+document.getElementById('connectBtn').addEventListener('click', connectSerial);
+document.getElementById('demoBtn').addEventListener('click', startDemo);
+document.getElementById('bellPreview').addEventListener('click', () => {
+  ensureAudioCtx(); playBell(false); showToast('🔔 Bell preview', 2000);
+});
+
+// Duration chips
+document.getElementById('durationChips').addEventListener('click', e => {
+  const chip = e.target.closest('.chip');
+  if (!chip || S.meditating) return;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chip.classList.add('active');
+  S.selectedDuration = parseInt(chip.dataset.min);
+  S.sessionDuration = S.selectedDuration * 60;
+  document.getElementById('timerDisplay').textContent = fmtTimer(S.sessionDuration);
+  document.getElementById('sessionBadge').textContent = S.selectedDuration + ' min';
+});
+
+// Session start/stop
+document.getElementById('sessionBtn').addEventListener('click', () => {
+  if (S.meditating) { endSession(); return; }
+  if (!S.live) { showToast('⚡ Connect Arduino or start Demo mode first', 3000); return; }
+  startSession();
+});
+
+// Volume sliders
+document.getElementById('bellVolSlider').addEventListener('input', e => {
+  document.getElementById('bellVolLabel').textContent = e.target.value + '%';
+});
+document.getElementById('chantVolSlider').addEventListener('input', e => {
+  document.getElementById('chantVolLabel').textContent = e.target.value + '%';
+});
+document.getElementById('chantAlphaVolSlider').addEventListener('input', e => {
+  document.getElementById('chantAlphaVolLabel').textContent = e.target.value + '%';
+});
+
+// Chant file upload
+document.getElementById('chantFile').addEventListener('change', async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  ensureAudioCtx();
+  const arrBuf = await file.arrayBuffer();
+  try {
+    S.chantBuffer = await S.audioCtx.decodeAudioData(arrBuf);
+    document.getElementById('chantFileName').textContent = file.name;
+    showToast('✅ Chant loaded: ' + file.name, 3000);
+  } catch(err) {
+    showToast('❌ Could not decode audio file', 3000);
+  }
+});
+
+/* ── INIT ────────────────────────────────────────────────────── */
+// Check Web Serial support
+if (!('serial' in navigator)) {
+  document.getElementById('compatNotice').classList.add('show');
+}
+
+// Start render loop
+updateLoop();
+</script>
+</body>
+</html>
